@@ -34,6 +34,9 @@ After installing use following cmd to boot Debian
   -device e1000,netdev=net0 \
   -display default,show-cursor=on
 
+The Debian screen does not resize with the window resize in mac. To solve it replace: display default,show-cursor=on with -display cocoa,zoom-to-fit=on,show-cursor=on
+Then further change the size and scale on sway.
+
 ---
 
 ## Installations
@@ -43,4 +46,12 @@ Now comes lot of reading part. Some of documentations to go through:-
  - [Sway](https://github.com/swaywm/sway/wiki)
 
 
-And i yet have to finalize the design for the desktop.
+## GTK application
+I have decided to use GTK binding of python called PyGObject. Just implemented some basic detection for applications on desktop. And read a lot of documentation.
+Documentation here is better structured.
+- [PyGObject](https://pygobject.gnome.org/getting_started.html)
+- [application-storage](https://specifications.freedesktop.org/desktop-entry/latest/)
+- [Gnome-Developer-Documentation](https://developer.gnome.org/documentation/tutorials/application.html)
+- [Gio and other modules](https://api.pygobject.gnome.org/Gio-2.0/index.html)
+
+
