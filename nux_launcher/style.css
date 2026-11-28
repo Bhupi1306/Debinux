@@ -1,0 +1,73 @@
+.background {
+	background: #92929220;
+}
+
+window {
+	background: transparent;
+}
+
+overlay {
+	background: transparent;
+}
+
+.main_box {
+	background-color: #1E223AA0;
+	border-radius: 2px;
+}
+
+.search_box {
+	background-color: #6272A5; 
+	color:#ffffffA0;
+	padding: 4px 10px;
+	font-size: 15px;
+	border-radius: 2px;
+	border: none;
+	border-bottom: 1px solid #ffffff80;
+	outline: none;
+	caret-color: white;
+}
+
+.search_box image {
+	color: white;
+}
+
+.search_box image:last-child {
+	opacity: 0;
+}
+
+.search_box:focus {
+	outline: none;
+}
+
+.app_list {
+	background-color: transparent;
+	color:#ffffffB0;
+}
+
+.app_list row {
+	border-bottom: 1px solid #7f7f7f30;
+	padding: 5px 10px;
+}
+	 
+
+.app_row {
+	background-color:black; 
+}
+
+.app_row:hover {
+	background-color: #383a4a;
+	color: white;
+}
+
+.app_row:selected {
+	background-color: #41445a;
+	color: white
+}
+
+scrollbar slider {
+	background-color: #555a70;
+	border-radius: 10px;
+	min-width: 3px;
+	min-height: 5px;
+}
+
